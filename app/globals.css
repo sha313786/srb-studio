@@ -1,21 +1,19 @@
-/* Tailwind v4 layered resets — do not remove */
-@tailwind reset;
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
-/* Optional: add your own base styles below this comment */
-
-/* Custom properties for the design system */
-:root {
+@theme {
   --radius-sm: 0.125rem;
   --radius-md: 0.5rem;
   --radius-lg: 0.75rem;
+  /* Add your custom colors here if needed */
 }
 
-/* Background patterns for depth */
-.background-pattern {
-  background-image:
-    radial-gradient(circle at 20% 20%, rgba(0, 212, 255, 0.08) 0%, transparent 50%),
-    radial-gradient(circle at 80% 80%, rgba(0, 212, 255, 0.05) 0%, transparent 50%);
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+  }
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+  }
 }
